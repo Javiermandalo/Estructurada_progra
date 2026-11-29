@@ -1,0 +1,10 @@
+{
+  "name": "gestor-podcasts",
+  "version": "1.0.0",
+  "description": "CRUD interactivo de episodios de podcast con Node.js y persistencia JSON",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT"
+}
